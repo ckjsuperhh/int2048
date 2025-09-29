@@ -1,0 +1,16 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /mnt/c/Users/ckjsuperhh6602/Desktop/acm班学习/c++/大作业3：int2048 -B /mnt/c/Users/ckjsuperhh6602/Desktop/acm班学习/c++/大作业3：int2048/cmake-build-debug
+-- The C compiler identification is GNU 13.2.0
+-- The CXX compiler identification is GNU 13.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (3.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /mnt/c/Users/ckjsuperhh6602/Desktop/acm班学习/c++/大作业3：int2048/cmake-build-debug

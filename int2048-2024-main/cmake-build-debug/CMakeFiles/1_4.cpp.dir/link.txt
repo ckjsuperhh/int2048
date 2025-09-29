@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/1_4.cpp.dir/data/Integer1/4.cpp.o CMakeFiles/1_4.cpp.dir/src/int2048.cpp.o CMakeFiles/1_4.cpp.dir/src/main.cpp.o -o 1_4.cpp 

@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/2_8.cpp.dir/data/Integer2/8.cpp.o CMakeFiles/2_8.cpp.dir/src/int2048.cpp.o CMakeFiles/2_8.cpp.dir/src/main.cpp.o -o 2_8.cpp 

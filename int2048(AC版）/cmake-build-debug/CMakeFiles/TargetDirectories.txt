@@ -1,0 +1,3 @@
+/mnt/e/c++/大作业3：int2048/int2048(AC版）/cmake-build-debug/CMakeFiles/int2048.dir
+/mnt/e/c++/大作业3：int2048/int2048(AC版）/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/e/c++/大作业3：int2048/int2048(AC版）/cmake-build-debug/CMakeFiles/rebuild_cache.dir

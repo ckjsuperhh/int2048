@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.28"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "3int2048",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "3int2048::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-3int2048-Debug-82b8986b0aa00c995aa0.json",
+					"name" : "3int2048",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/mnt/c/Users/ckjsuperhh6602/Desktop/acm\u73ed\u5b66\u4e60/c++/\u5927\u4f5c\u4e1a3\uff1aint2048/cmake-build-debug",
+		"source" : "/mnt/c/Users/ckjsuperhh6602/Desktop/acm\u73ed\u5b66\u4e60/c++/\u5927\u4f5c\u4e1a3\uff1aint2048"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

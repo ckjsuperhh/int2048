@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /mnt/c/Users/ckjsuperhh6602/Desktop/acm班学习/c++/大作业3：int2048/int2048-2024-main -B /mnt/c/Users/ckjsuperhh6602/Desktop/acm班学习/c++/大作业3：int2048/int2048-2024-main/cmake-build-debug
+-- Configuring done (0.3s)
+-- Generating done (2.0s)
+-- Build files have been written to: /mnt/c/Users/ckjsuperhh6602/Desktop/acm班学习/c++/大作业3：int2048/int2048-2024-main/cmake-build-debug

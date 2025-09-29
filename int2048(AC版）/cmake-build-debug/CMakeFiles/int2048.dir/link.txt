@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/int2048.dir/main.cpp.o -o int2048 
